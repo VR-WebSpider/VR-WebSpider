@@ -1,6 +1,6 @@
 # Hi there, I'm Vivekanand Rajbhar (VR / WebSpider) 👋
 
-### Game Developer · 3D Artist · Systems Programmer | BCA + ADIDG
+### Game Developer · 3D Artist with AI Workflow · R&D Engineer | BCA + ADIDG
 
 📍 Indore, India  
 🌐 Portfolio: [webspiderstudios.com](https://webspiderstudios.com/) | 💼 LinkedIn: [vivekanand-rajbhar](https://www.linkedin.com/in/vivekanand-rajbhar-7097063a1)
@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-I am a Game Developer and 3D Artist bridging **code and visual art** — from engineering gameplay systems in Unreal Engine 5 (C++) and Unity (C#) to creating 3D game assets, character setups, and procedural pipelines.
+I am a Game Developer and R&D Engineer working in 3D world with Agentic AI Art workflow bridging **code and visual art** — from engineering gameplay systems in Unreal Engine (C++) and Unity (C#) to creating 3D game assets, character setups, game mechanics, and custom tools.
 
 I work mostly using **C#, C++, and Python**, and I use **Agentic AI workflows heavily** (with a strong focus on **locally hosted open-weight LLMs**) to build complex developer tools, automated pipelines, and responsive gameplay mechanics.
 
