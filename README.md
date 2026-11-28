@@ -1,6 +1,6 @@
 # Hi there, I'm Vivekanand Rajbhar (VR / WebSpider) 👋
 
-### Game Developer · 3D Artist with AI Workflow · R&D Engineer | BCA + ADIDG
+### Game Developer · R&D Engineer · 3D Artist with AI Workflow | BCA + ADIDG
 
 📍 Indore, India  
 🌐 Portfolio: [webspiderstudios.com](https://webspiderstudios.com/) | 💼 LinkedIn: [vivekanand-rajbhar](https://www.linkedin.com/in/vivekanand-rajbhar-7097063a1)
