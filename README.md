@@ -15,7 +15,7 @@ I work mostly using **C#, C++, and Python**, and I use **Agentic AI workflows he
 
 I created **WebSpider Studios** as an independent creative space to research, self-learn, and build games and experimental tools. My focus is on real-time interactive experiences, game mechanics, 3D pipelines, and systems programming.
 
-Currently completing my **Bachelor of Computer Applications (BCA)** at Devi Ahilya Vishwavidyalaya (DAVV) along with the **ADIDG (Advanced Program in Interactive Design & Games — 576 hrs)** from MAAC — combining computer science fundamentals with hands-on game art and interactive design.
+Currently completing my **Bachelor of Computer Applications (BCA)** at Devi Ahilya Vishwavidyalaya (DAVV), having completed the **ADIDG (Advanced Program in Interactive Design & Games)** from MAAC — combining computer science fundamentals with hands-on game art and interactive design.
 
 ---
 
@@ -24,7 +24,7 @@ Currently completing my **Bachelor of Computer Applications (BCA)** at Devi Ahil
 | Program | Institution | Focus Areas |
 |---------|-------------|-------------|
 | **BCA** (Bachelor of Computer Applications) | Devi Ahilya Vishwavidyalaya (DAVV), Indore | Python, Computer Graphics, Cloud Computing, Cyber Security, Web Development (HTML/CSS/JS, PHP/MySQL), DBMS (PL/SQL), Java, Data Structures, Computer Networks |
-| **ADIDG** (Advanced Program in Interactive Design & Games — 576 hrs) | MAAC | 3D Design & Modelling (3DS Max, Maya, Mudbox), Digital Sculpting, Look Development, Lighting & Rendering, Character Setup & Skinning, Character Animation, Game Engine Workflow (Unity, Unreal), Level Design, VR/AR (Vuforia SDK), Mobile Game Creation |
+| **ADIDG** (Advanced Program in Interactive Design & Games) | MAAC | 3D Design & Modelling (3DS Max, Maya, Mudbox), Digital Sculpting, Look Development, Lighting & Rendering, Character Setup & Skinning, Character Animation, Game Engine Workflow (Unity, Unreal), Level Design, VR/AR (Vuforia SDK), Mobile Game Creation |
 
 ---
 
